@@ -1,7 +1,8 @@
 ### debug.from.line() can be used to examine the variables that exist in a script on a line-by-line basis.
 
 An example script:
-`x <- data.frame(1:5, 6:10)
+```{r}
+x <- data.frame(1:5, 6:10)
 y <- 2
 z <- 3 + y
 
@@ -13,7 +14,7 @@ warning.trace <- function(x, forward = F) {
   return(df1)
 }
 
-source("./inst/testdata/test3.R")`
-
+source("./inst/testdata/test3.R")
+```
 Calling `debug.from.line()` with no parameters will return the state of all variables at the end of execution. For the example script above, the following would be returned:
 
