@@ -16,5 +16,6 @@ warning.trace <- function(x, forward = F) {
 
 source("./inst/testdata/test3.R")
 ```
+
 Calling `debug.from.line()` with no parameters will return the state of all variables at the end of execution. For the example script above, the following would be returned:
 
